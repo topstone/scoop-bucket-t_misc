@@ -1,5 +1,5 @@
 {
-    "version": "2.9.3",
+    "version": "2.9.4",
     "description": "Powerful, free tools to manipulate PDF files. (Non-Commercial Use License)",
     "homepage": "https://community.coherentpdf.com/",
     "license": "AGPL-3.0",
@@ -16,7 +16,7 @@
         }
     },
     "url": "https://github.com/coherentgraphics/cpdf-binaries/archive/master.zip",
-    "hash": "55b0a5271a764fcc431209cf6cff240403bc4a359f0b2e27de415b4b2d01d120",
+    "hash": "46e51438b2c1d32df1873c209cb0bf59c4c267479740daff6aea903da2b29505",
     "extract_dir": "cpdf-binaries-master",
     "checkver": {
         "url": "https://github.com/coherentgraphics/cpdf-binaries/tags",
