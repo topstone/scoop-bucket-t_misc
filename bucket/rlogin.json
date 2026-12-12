@@ -1,15 +1,15 @@
 {
-    "version": "2.32.0",
+    "version": "2.32.1",
     "description": "A Terminal software",
     "homepage": "https://github.com/kmiya-culti/RLogin",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/kmiya-culti/RLogin/releases/download/2.32.0/rlogin_x32.zip",
-            "hash": "115a77c001ba421cf4ab2684e6f75b641b7f94f148a887ac3e7b79b3aab14de0"
+            "url": "https://github.com/kmiya-culti/RLogin/releases/download/2.32.1/rlogin_x32.zip",
+            "hash": "02133a05a24fb44ca777de35bdba323037662911f09067cd9b90719b879c2cdf"
         },
         "64bit": {
-            "url": "https://github.com/kmiya-culti/RLogin/releases/download/2.32.0/rlogin_x64.zip",
-            "hash": "e8e1c8dfaf21cbd403b279a17194c05e38f45d330751d66c7965c266661c100f"
+            "url": "https://github.com/kmiya-culti/RLogin/releases/download/2.32.1/rlogin_x64.zip",
+            "hash": "3d36a35d960edeae6a63b1b9ade6f18b6564e887a686177f64dd30c3e667ae0f"
         }
     },
     "shortcuts": [
