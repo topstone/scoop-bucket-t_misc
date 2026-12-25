@@ -1,10 +1,10 @@
 {
-    "version": "2.00",
+    "version": "2.01",
     "description": "To merge, split PDF files.",
     "homepage": "http://uchijyu.s601.xrea.com/wordpress/pdf_as/",
     "license": "Freeware",
-    "url": "https://ftp.vector.co.jp/79/37/3974/pdfas200.zip",
-    "hash": "16291fbc5efca402cd0bf16cb2489dbafe2770bd3d00037e24cd5ae39080e2dc",
+    "url": "https://ftp.vector.co.jp/79/41/3974/pdfas201.zip",
+    "hash": "c66550977bc922b177c7479c06b40cae8d3d5aa879a184044f4df52568130df0",
     "shortcuts": [
         [
             "pdf_as.exe",
